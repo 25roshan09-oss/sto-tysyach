@@ -26,7 +26,7 @@
             background: #101d43;
             color: white;
             min-height: 115px;
-            padding: 20px 30px;
+            padding: 20px max(30px, calc((100% - 1200px) / 2 + 280px));
             position: relative;
             overflow: hidden;
             border-bottom: 4px solid #20c77b;
@@ -285,6 +285,10 @@
         /* MOBILE VERSION */
 
         @media (max-width: 700px) {
+            header {
+                 padding: 20px;
+            }
+
 
             .page {
                 flex-direction: column;
